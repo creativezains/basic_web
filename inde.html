@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    
+    <Center>
+        <h1>Form Submission</h1>
+    </Center>
+
+    <Form>
+        <fieldset>
+            <legend>Bio-Data</legend>
+            
+            <br>
+
+            <label for="name" >Name</label>
+            <input id="name" type="text" maxlength="16">
+
+            <br>
+            <br>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" minlength="6" maxlength="12">
+            
+            <br>
+            <br>
+
+            <label for="dob">DOB</label>
+            <input type="date">
+
+            <br>
+            <br>
+
+            <label for="age" >Age</label>
+            <input id="age" type="number" max="24" min="18">
+
+            <br>
+            <br>
+
+            <label for="profile pic" >Profile Picture</label>
+            <input id="profile pic" type="file">
+
+            <br>
+            <br>
+
+            <label for="male" >Male</label>
+            <input id="male" type="radio" checked>
+
+            <label for="Female" >Female</label>
+            <input id="Female" type="radio" >
+
+            <br>
+            <br>
+
+            <label for="Nationality"> Select Nationality </label>
+            <select name="Nationality" id="Nationality">
+                <option value="">Pakistani</option>
+                <option value="">US Citizen</option>
+                <option value="">UK Citizen</option>
+            </select>
+
+            <br>
+            <br>
+
+            <label for="City"> Select City </label>
+            <select name="City" id= "City">
+                <option value="">Karachi</option>
+                <option value="">Lahore</option>
+                <option value="">Islamabad</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+        
+        <fieldset>
+            <legend> Professional Experience </legend>
+
+            <label for="qualification" >Qualification</label>
+            <input id="qualification" type="text" minlength="5" >
+            
+            <br>
+            <br>
+            
+            <label for="City"> Select City </label>
+            <select name="education" id= "education">
+                <option value="">Matric</option>
+                <option value="">Inter</option>
+                <option value="">Graduate</option>
+            </select>
+        </fieldset>
+        <br>
+        <fieldset>
+
+            <legend>Other Details</legend>
+           
+            <br>
+
+            <label for="Subect" > Favorite Subject </label>
+            <select name="Favorte Subect" id= "Subect">
+                <option value="">English</option>
+                <option value="">Maths</option>
+                <option value="">History</option>
+            </select>
+
+        </fieldset>
+
+       
+    </Form>
+</body>
+</html>
